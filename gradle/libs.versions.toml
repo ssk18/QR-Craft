@@ -39,12 +39,14 @@ androidx-datastore = "1.1.7"
 work = "2.10.1"
 koin-annotations = "2.0.1-Beta1"
 ktorClientLogging = "3.1.3"
-adaptive = "1.1.1"
+adaptive = "1.1.2"
+cameraX = "1.5.0-beta02"
+accompanist-permissions = "0.37.3"
 
 # Project versions
-projectApplicationId = "com.ssk.notemark"
+projectApplicationId = "com.ssk.qrcraft"
 projectVersionName = "1.0"
-projectMinSdkVersion = "26"
+projectMinSdkVersion = "30"
 projectTargetSdkVersion = "36"
 projectCompileSdkVersion = "36"
 projectVersionCode = "1"
@@ -72,6 +74,13 @@ accompanist-insets = { group = "com.google.accompanist", name = "accompanist-ins
 accompanist-systemuicontroller = { group = "com.google.accompanist", name = "accompanist-systemuicontroller", version.ref = "accompanist" }
 kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "coroutines" }
 material3-adaptive = { module = "org.jetbrains.compose.material3.adaptive:adaptive", version.ref = "adaptive" }
+
+# CameraX
+camerax-core = { module = "androidx.camera:camera-core", version.ref = "cameraX" }
+camerax-camera2 = { module = "androidx.camera:camera-camera2", version.ref = "cameraX" }
+camerax-lifecycle = { module = "androidx.camera:camera-lifecycle", version.ref = "cameraX" }
+androidx-camera-compose = { module = "androidx.camera:camera-compose", version.ref = "cameraX" }
+accompanist-permissions = { module = "com.google.accompanist:accompanist-permissions", version.ref = "accompanist-permissions" }
 
 hilt = { module = "com.google.dagger:hilt-android", version.ref = "hilt" }
 hilt-compiler = { module = "com.google.dagger:hilt-android-compiler", version.ref = "hilt" }
@@ -153,14 +162,14 @@ androidDynamicFeature = { id = "com.android.dynamic-feature", version.ref = "agp
 room = { id = "androidx.room", version.ref = "room" }
 kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
 
-notemark-android-application = { id = "notemark.android.application", version = "unspecified"}
-notemark-android-application-compose = { id = "notemark.android.application.compose", version = "unspecified"}
-notemark-android-library = { id = "notemark.android.library", version = "unspecified"}
-notemark-android-library-compose = { id = "notemark.android.library.compose", version = "unspecified"}
-notemark-android-feature-ui = { id = "notemark.android.feature.ui", version = "unspecified"}
-notemark-android-room = { id = "notemark.android.room", version = "unspecified"}
-notemark-jvm-ktor = { id = "notemark.jvm.ktor", version = "unspecified" }
-notemark-jvm-library = { id = "notemark.jvm.library", version = "unspecified"}
+qr-craft-android-application = { id = "qr-craft.android.application", version = "unspecified"}
+qr-craft-android-application-compose = { id = "qr-craft.android.application.compose", version = "unspecified"}
+qr-craft-android-library = { id = "qr-craft.android.library", version = "unspecified"}
+qr-craft-android-library-compose = { id = "qr-craft.android.library.compose", version = "unspecified"}
+qr-craft-android-feature-ui = { id = "qr-craft.android.feature.ui", version = "unspecified"}
+qr-craft-android-room = { id = "qr-craft.android.room", version = "unspecified"}
+qr-craft-jvm-ktor = { id = "qr-craft.jvm.ktor", version = "unspecified" }
+qr-craft-jvm-library = { id = "qr-craft.jvm.library", version = "unspecified"}
 
 [bundles]
 compose = [

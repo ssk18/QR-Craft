@@ -1,4 +1,5 @@
 pluginManagement {
+    includeBuild("build-logic")
     repositories {
         google {
             content {
@@ -18,12 +19,18 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
+gradle.startParameter.excludedTaskNames.addAll(listOf(":build-logic:convention:testClasses"))
 
 rootProject.name = "QR-Craft"
+enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 include(":app")
 include(":core")
 include(":core:presentation:designsystem")
-include(":build-logic")
-include(":build-logic:convention")
 include(":core:presentation")
 include(":core:presentation:ui")
+include(":core:domain")
+include(":core:data")
+include(":camera")
+include(":camera:presentation")
+include(":camera:data")
+include(":camera:domain")

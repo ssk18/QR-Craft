@@ -8,7 +8,7 @@ class AndroidFeatureUiConventionPlugin: Plugin<Project> {
     override fun apply(target: Project) {
         target.run {
             pluginManager.run {
-                apply("notemark.android.library.compose")
+                apply("qr-craft.android.library.compose")
             }
 
             dependencies {

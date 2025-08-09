@@ -31,7 +31,7 @@ gradlePlugin {
             implementationClass = "AndroidLibraryComposeConventionPlugin"
         }
         register("androidFeatureUi") {
-            id = "notemark.android.feature.ui"
+            id = "qr-craft.android.feature.ui"
             implementationClass = "AndroidFeatureUiConventionPlugin"
         }
         register("androidRoom") {
