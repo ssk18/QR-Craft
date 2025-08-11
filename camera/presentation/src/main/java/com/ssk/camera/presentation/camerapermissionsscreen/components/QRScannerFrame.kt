@@ -1,4 +1,4 @@
-package com.ssk.camera.presentation.camerapermissionsscreen
+package com.ssk.camera.presentation.camerapermissionsscreen.components
 
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.layout.size

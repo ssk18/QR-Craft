@@ -8,7 +8,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.ui.Modifier
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.lifecycle.lifecycleScope
-import com.ssk.camera.presentation.camerapermissionsscreen.CameraPreviewScreen
+import com.ssk.camera.presentation.camerapermissionsscreen.CameraPreviewScreenRoot
 import com.ssk.core.designsystem.theme.QRCraftTheme
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
@@ -33,7 +33,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             QRCraftTheme {
-                CameraPreviewScreen(
+                CameraPreviewScreenRoot(
                     modifier = Modifier.fillMaxSize(),
                 )
             }

@@ -1,10 +1,8 @@
 package com.ssk.camera.presentation.camerapermissionsscreen.handler
 
+import androidx.camera.core.SurfaceRequest
+
 data class CameraPermissionState(
-    val isGranted: Boolean = false,
-    val isPermissionRequested: Boolean = false,
-    val shouldShowRationale: Boolean = false,
-    val isPermanentlyDenied: Boolean = false,
-    val showPermissionDialog: Boolean = false,
-    val isLoading: Boolean = false
+    val surfaceRequest: SurfaceRequest? = null,
+    val showPermissionDialog: Boolean = false
 )
